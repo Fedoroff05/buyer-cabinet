@@ -1,0 +1,16 @@
+const assert = require('node:assert/strict')
+const order = require('./dist/order.json')
+const matched = order.items.filter(item => item.status === 'matched')
+assert.equal(order.items.length, 10)
+assert.equal(matched.length, 9)
+for (const item of matched) {
+  assert.equal(item.quantity * item.unitPriceKopecks, item.lineTotalKopecks)
+}
+const total = matched.reduce((sum, item) => sum + item.lineTotalKopecks, 0)
+assert.equal(total, order.totalKopecks)
+assert.equal(total, 13178600)
+const pending = order.items.find(item => item.status === 'pending')
+assert.equal(pending.unitPriceKopecks, null)
+assert.equal(pending.lineTotalKopecks, null)
+assert.equal(require('node:fs').readFileSync('./dist/' + order.invoice.filename).toString('ascii', 0, 5), '%PDF-')
+console.log('OK: 9/10, 131 786 RUB, PDF')
