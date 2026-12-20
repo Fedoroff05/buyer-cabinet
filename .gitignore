@@ -1,0 +1,5 @@
+*.db
+*.db-*
+.env
+buyer-cabinet
+buyer-cabinet.exe

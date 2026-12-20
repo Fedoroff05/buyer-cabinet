@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: buyer-cabinet-fedoroff05
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    autoDeployTrigger: off
