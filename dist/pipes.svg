@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 230">
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#90cfff" opacity=".23"/></pattern>
+<g id="pipe" stroke="#91cbff" stroke-width="1.3" fill="#204995">
+<path d="M0 -42H310V42H0"/><path d="M80-42V42M88-42V42M100-42V42" opacity=".5"/>
+<path d="M0-46H50A20 46 0 0 1 50 46H0Z"/><ellipse rx="23" ry="46"/><ellipse rx="18" ry="39" fill="#153771"/>
+<path d="M15-22A19 40 0 0 0 15 22M50-46A23 46 0 0 1 50 46M43-46A23 46 0 0 1 43 46M74-24H310M74-17H310M74 24H310" fill="none" opacity=".65"/></g></defs>
+<path fill="url(#grid)" d="M60 0h270v200H60z"/>
+<g opacity=".7" transform="rotate(-32 180 100)"><use href="#pipe" x="146" y="52"/><use href="#pipe" x="100" y="124"/><use href="#pipe" transform="translate(165 190) scale(.71)"/></g></svg>

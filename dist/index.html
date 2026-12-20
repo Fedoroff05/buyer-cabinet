@@ -1,0 +1,8 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Заявка · Комплект</title><link rel="stylesheet" href="style.css">
+<header><div class="wrap flex"><strong><svg width="32" height="32" viewBox="0 0 32 32" fill="#285df5"><path d="M1 8 15 0v11L1 19zm0 15 14-8v10L1 32zm17-9L31 6v11l-13 8zm0 13 7-4 6 4-7 5z"/></svg>Комплект</strong><span class="caption">Кабинет покупателя</span><button id="company"><b>УП</b><span>ООО Учебный покупатель</span>⌄</button></div></header>
+<main class="wrap"><div class="flex title"><h1 id="number">Заявка</h1><label>Демо <select id="stage" aria-label="Сценарий демонстрации"><option>Заявка принята</option><option selected>Подбор товаров</option><option>Предложение готово</option><option>Подготовка к отгрузке</option><option>Отгружено</option></select></label></div>
+<div class="grid" aria-live="polite"><section id="progress"></section><section id="bill"></section></div>
+<section class="list"><div class="flex tools"><h2>Позиции заявки</h2><div id="filters"></div><input id="query" type="search" placeholder="Поиск по товарам" aria-label="Поиск по товарам и артикулам"></div>
+<div class="row head"><span>Ваша заявка</span><span>Предложение поставщика</span><span>Кол-во</span><span>Цена</span><span>Сумма</span><span>Отгрузка после оплаты</span></div><div id="rows"></div></section>
+<footer>Учебная заявка · Все реквизиты вымышлены <button id="details">Реквизиты плательщика ↗</button></footer></main>
+<dialog><form method="dialog"><button aria-label="Закрыть">×</button></form><h2>Покупатель и плательщик</h2><div id="payer"></div></dialog><script type="module" src="app.js"></script></html>
